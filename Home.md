@@ -15,7 +15,7 @@ The date information is supplied as command line parameters: year, month, and da
 ## Usage
 Executing the program with no parameters will display usage information:
 
-![Displaying usage information](http://www.wtblock.org/images/save/SetDateTakenUsage.jpg)
+![Displaying usage information](http://www.wtblock.org/images/save/SetDateTakenUsage1.jpg)
 
 ***
 ## Scenarios
